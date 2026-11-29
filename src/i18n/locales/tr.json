@@ -46,6 +46,10 @@
     },
     "allRepos": "GitHub'daki tüm açık repolara bak",
     "items": {
+      "pawdemy": {
+        "description": "Köpek, kedi, tavşan, kuş ve daha fazlası için bakım, eğitim ve anılar: her hayvana özel plan, aşı hatırlatıcıları, 61 animasyonlu ders ve fotoğraflı anı defteri. iPhone'unuzda gizli, ailenizle paylaşılır.",
+        "update": "Artık App Store'da, 6 dilde."
+      },
       "atleva": {
         "description": "Ekipmansız ev antrenmanları. Bir hedef seçin, vücut haritasında odak bölgelerinize dokunun ve nasıl hissettiğinize uyum sağlayan bir plan alın; 119 egzersiz videosu internetsiz çalışır.",
         "update": "Artık App Store'da, 11 dilde."

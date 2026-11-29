@@ -46,6 +46,10 @@
     },
     "allRepos": "Ver todos los repositorios públicos en GitHub",
     "items": {
+      "pawdemy": {
+        "description": "Cuidados, adiestramiento y recuerdos para perros, gatos, conejos, aves y más: un plan para cada mascota, recordatorios de vacunas, 61 lecciones animadas y un álbum de recuerdos. Privado en tu iPhone y compartido con tu familia.",
+        "update": "Ya en el App Store, en 6 idiomas."
+      },
       "atleva": {
         "description": "Entrenamientos en casa sin equipamiento. Elige un objetivo, toca tus zonas de enfoque en el mapa corporal y recibe un plan que se adapta a cómo te sientes, con 119 vídeos de ejercicios que funcionan sin conexión.",
         "update": "Ya en la App Store, en 11 idiomas."

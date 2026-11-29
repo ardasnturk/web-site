@@ -1,3 +1,5 @@
+import pawdemyIcon from "../assets/projects/pawdemy/icon.png";
+import pawdemyBanner from "../assets/projects/pawdemy/banner.jpg";
 import weightlyIcon from "../assets/projects/weightly/icon.png";
 import weightlyBanner from "../assets/projects/weightly/banner.jpg";
 import finlyIcon from "../assets/projects/finly/icon.png";
@@ -58,6 +60,19 @@ export const GITHUB_URL = "https://github.com/ardasnturk";
 export const EMAIL = "hello@ardasnturk.com";
 
 export const projects: Project[] = [
+  {
+    id: "pawdemy",
+    name: "Pawdemy",
+    status: "live",
+    icon: pawdemyIcon,
+    banner: pawdemyBanner,
+    featured: true,
+    version: "1.2.0",
+    updatedAt: "2026-11-28",
+    technologies: ["Swift", "SwiftUI", "CloudKit", "Foundation Models", "WidgetKit"],
+    appStoreUrl: "https://apps.apple.com/app/id6834713847",
+    websiteUrl: "https://pawdemy.ardasnturk.com",
+  },
   {
     id: "atleva",
     name: "Atleva",

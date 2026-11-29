@@ -3,7 +3,7 @@ import { motion } from "motion/react";
 import { CLAIM_URL, findProject } from "../data/projects";
 import Reveal from "./Reveal";
 
-const claimApps = ["finly", "weightly", "lunavia", "atleva"].map(findProject);
+const claimApps = ["pawdemy", "finly", "weightly", "lunavia", "atleva"].map(findProject);
 
 const Claim = () => {
   const { t } = useTranslation();
@@ -38,7 +38,7 @@ const Claim = () => {
               </a>
             </div>
 
-            <ul className="grid max-w-xs grid-cols-2 gap-4 justify-self-center">
+            <ul className="flex max-w-sm flex-wrap justify-center gap-4 justify-self-center">
               {claimApps.map((app, index) => (
                 <motion.li
                   key={app.id}

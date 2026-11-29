@@ -46,6 +46,10 @@
     },
     "allRepos": "Ver todos os repositórios públicos no GitHub",
     "items": {
+      "pawdemy": {
+        "description": "Cuidados, adestramento e memórias para cães, gatos, coelhos, aves e mais: um plano para cada pet, lembretes de vacinas, 61 lições animadas e um álbum de memórias. Privado no seu iPhone e compartilhado com a sua família.",
+        "update": "Agora na App Store, em 6 idiomas."
+      },
       "atleva": {
         "description": "Treinos em casa sem equipamento. Escolha um objetivo, toque nas áreas de foco no mapa do corpo e receba um plano que se adapta a como você se sente, com 119 vídeos de exercícios que funcionam offline.",
         "update": "Agora na App Store, em 11 idiomas."

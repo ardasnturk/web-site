@@ -46,6 +46,10 @@
     },
     "allRepos": "See all public repositories on GitHub",
     "items": {
+      "pawdemy": {
+        "description": "Pet care, training and memories for dogs, cats, rabbits, birds and more: a plan for each pet, vaccine reminders, 61 animated lessons and a photo memory book. Private on your iPhone, shared with your family.",
+        "update": "Now on the App Store, in 6 languages."
+      },
       "atleva": {
         "description": "No-equipment home workouts. Pick a goal, tap your focus areas on the body map and get a plan that adapts to how you feel, with 119 exercise videos that work offline.",
         "update": "Now on the App Store, in 11 languages."

@@ -46,6 +46,10 @@
     },
     "allRepos": "Vedi tutti i repository pubblici su GitHub",
     "items": {
+      "pawdemy": {
+        "description": "Cura, addestramento e ricordi per cani, gatti, conigli, uccelli e altro: un piano per ogni animale, promemoria dei vaccini, 61 lezioni animate e un album dei ricordi. Privato sul tuo iPhone, condiviso con la tua famiglia.",
+        "update": "Ora su App Store, in 6 lingue."
+      },
       "atleva": {
         "description": "Allenamenti a casa senza attrezzi. Scegli un obiettivo, tocca le zone da allenare sulla mappa del corpo e ricevi un piano che si adatta a come ti senti, con 119 video di esercizi che funzionano anche offline.",
         "update": "Ora su App Store, in 11 lingue."
