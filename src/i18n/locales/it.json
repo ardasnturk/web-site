@@ -80,9 +80,6 @@
       "kickoff": {
         "description": "Risultati in diretta, formazioni, statistiche e avvisi di calcio da migliaia di competizioni, gratis. Kickoff Pro aggiunge previsioni con IA per ogni partita."
       },
-      "elemix": {
-        "description": "Un rilassante puzzle a elementi per iPhone. Combina i materiali, trascina l'orologio e regola la temperatura per raggiungere l'obiettivo in livelli infiniti."
-      },
       "vitrin": {
         "description": "Legge il codice della tua app e crea metadati dello store, screenshot e App Preview, poi gestisce tutto il tuo App Store Connect da un'unica app per Mac. Basato su Claude Code.",
         "update": "I metadati ora seguono il vero funzionamento della ricerca su App Store, con nuovi controlli sulle parole chiave."

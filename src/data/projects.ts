@@ -16,8 +16,6 @@ import howWellIcon from "../assets/projects/howwell/icon.png";
 import howWellBanner from "../assets/projects/howwell/banner.jpg";
 import kickoffIcon from "../assets/projects/kickoff/icon.png";
 import kickoffBanner from "../assets/projects/kickoff/banner.jpg";
-import elemixIcon from "../assets/projects/elemix/icon.png";
-import elemixBanner from "../assets/projects/elemix/banner.jpg";
 import vitrinIcon from "../assets/projects/vitrin/icon.png";
 import vitrinBanner from "../assets/projects/vitrin/banner.jpg";
 import remoteCodeIcon from "../assets/projects/remote-code/icon.png";
@@ -168,15 +166,6 @@ export const projects: Project[] = [
     banner: kickoffBanner,
     technologies: ["Swift", "SwiftUI", "Supabase", "Live Activities", "AI"],
     websiteUrl: "https://kickoff.ardasnturk.com",
-  },
-  {
-    id: "elemix",
-    name: "Elemix",
-    status: "comingSoon",
-    icon: elemixIcon,
-    banner: elemixBanner,
-    technologies: ["Swift", "SwiftUI", "RevenueCat"],
-    websiteUrl: "https://elemix.ardasnturk.com",
   },
   {
     id: "vitrin",

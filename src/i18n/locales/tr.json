@@ -80,9 +80,6 @@
       "kickoff": {
         "description": "Binlerce turnuvadan canlı futbol skorları, kadrolar, istatistikler ve bildirimler, ücretsiz. Kickoff Pro her maç için yapay zeka tahmini ekler."
       },
-      "elemix": {
-        "description": "iPhone için sakin bir element bulmacası. Malzemeleri birleştirin, saati sürükleyin, sıcaklığı ayarlayın ve sonsuz bölümlerde hedefe ulaşın."
-      },
       "vitrin": {
         "description": "Uygulamanızın kodunu okur; mağaza metinlerini, ekran görüntülerini ve App Preview videolarını üretir, sonra tüm App Store Connect'inizi tek bir Mac uygulamasından yönetir. Claude Code ile çalışır.",
         "update": "Metinler artık App Store aramasının gerçek işleyişine göre yazılıyor; yeni anahtar kelime kontrolleri eklendi."

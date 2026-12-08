@@ -80,9 +80,6 @@
       "kickoff": {
         "description": "수천 개 대회의 축구 실시간 스코어, 라인업, 통계, 알림을 무료로. Kickoff Pro에서는 모든 경기의 AI 예측도 볼 수 있어요."
       },
-      "elemix": {
-        "description": "iPhone으로 즐기는 차분한 원소 퍼즐 게임. 재료를 조합하고, 시계를 돌리고, 온도를 맞춰서 끝없이 이어지는 레벨의 목표를 달성해 보세요."
-      },
       "vitrin": {
         "description": "앱 코드를 읽고 스토어 메타데이터, 스크린샷, App Preview를 만든 다음, App Store Connect 관리까지 Mac 앱 하나로 해결해요. Claude Code로 작동해요.",
         "update": "메타데이터가 App Store 검색의 실제 방식에 맞춰 작성되고, 새로운 키워드 검사도 추가됐어요."

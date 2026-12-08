@@ -80,9 +80,6 @@
       "kickoff": {
         "description": "Resultados en directo, alineaciones, estadísticas y alertas de fútbol de miles de competiciones, gratis. Kickoff Pro añade pronósticos con IA para cada partido."
       },
-      "elemix": {
-        "description": "Un tranquilo juego de puzles de elementos para iPhone. Combina materiales, arrastra el reloj y ajusta la temperatura para alcanzar el objetivo en niveles infinitos."
-      },
       "vitrin": {
         "description": "Lee el código de tu app y crea los metadatos de la tienda, las capturas y las App Previews, y luego gestiona todo tu App Store Connect desde una sola app para Mac. Impulsado por Claude Code.",
         "update": "Los metadatos ahora siguen cómo funciona de verdad la búsqueda de la App Store, con nuevas comprobaciones de palabras clave."

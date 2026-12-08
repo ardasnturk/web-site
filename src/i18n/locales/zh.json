@@ -80,9 +80,6 @@
       "kickoff": {
         "description": "免费查看数千项赛事的足球实时比分、阵容、数据和提醒。Kickoff Pro 还为每场比赛提供 AI 预测。"
       },
-      "elemix": {
-        "description": "一款适合 iPhone 的轻松元素解谜游戏。组合材料、拨动时钟、调节温度，在无尽的关卡中达成目标。"
-      },
       "vitrin": {
         "description": "读取你的应用代码，生成商店元数据、截图和 App Preview，再用一个 Mac 应用管理你的整个 App Store Connect。由 Claude Code 驱动。",
         "update": "元数据现在贴合 App Store 搜索的真实机制，还新增了关键词检查。"

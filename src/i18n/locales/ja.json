@@ -80,9 +80,6 @@
       "kickoff": {
         "description": "数千の大会のサッカーのライブスコア、スタメン、スタッツ、通知を無料で。Kickoff Pro なら全試合のAI予想も見られます。"
       },
-      "elemix": {
-        "description": "iPhone で遊べる、落ち着いたエレメントパズル。素材を組み合わせ、時計をドラッグし、温度を調整して、果てしなく続くステージでゴールを目指します。"
-      },
       "vitrin": {
         "description": "アプリのコードを読み取り、ストアのメタデータ、スクリーンショット、App Preview を作成。さらに App Store Connect の運用を1つの Mac アプリにまとめます。Claude Code で動きます。",
         "update": "メタデータが App Store の検索の仕組みに沿った内容になり、新しいキーワードチェックも加わりました。"
