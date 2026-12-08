@@ -3,7 +3,15 @@ import { motion } from "motion/react";
 import { CLAIM_URL, findProject } from "../data/projects";
 import Reveal from "./Reveal";
 
-const claimApps = ["pawdemy", "finly", "weightly", "lunavia", "atleva"].map(findProject);
+const claimApps = [
+  "confettio",
+  "stridea",
+  "pawdemy",
+  "finly",
+  "weightly",
+  "lunavia",
+  "atleva",
+].map(findProject);
 
 const Claim = () => {
   const { t } = useTranslation();

@@ -46,6 +46,14 @@
     },
     "allRepos": "Ver todos los repositorios públicos en GitHub",
     "items": {
+      "confettio": {
+        "description": "12 juegos de fiesta en un solo móvil: Tómbola con voz de locutor natural, ¿Quién es el espía?, Adivina en la frente, Verdad o reto y más, con Nochevieja y el modo Medianoche incluidos. Sin anuncios, sin suscripción, sin cuenta.",
+        "update": "Ya en el App Store, en 7 idiomas."
+      },
+      "stridea": {
+        "description": "Tu ciudad empieza bajo la niebla y cada paseo la despeja. Monumentos, museos y parques por los que pasas se suman a tu colección y ganan copas, con paseos en el Apple Watch y competiciones de terreno nuevo con amigos.",
+        "update": "Ya en el App Store, en 12 idiomas."
+      },
       "pawdemy": {
         "description": "Cuidados, adiestramiento y recuerdos para perros, gatos, conejos, aves y más: un plan para cada mascota, recordatorios de vacunas, 61 lecciones animadas y un álbum de recuerdos. Privado en tu iPhone y compartido con tu familia.",
         "update": "Ya en el App Store, en 6 idiomas."

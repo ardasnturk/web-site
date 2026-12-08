@@ -1,3 +1,7 @@
+import confettioIcon from "../assets/projects/confettio/icon.png";
+import confettioBanner from "../assets/projects/confettio/banner.jpg";
+import strideaIcon from "../assets/projects/stridea/icon.png";
+import strideaBanner from "../assets/projects/stridea/banner.jpg";
 import pawdemyIcon from "../assets/projects/pawdemy/icon.png";
 import pawdemyBanner from "../assets/projects/pawdemy/banner.jpg";
 import weightlyIcon from "../assets/projects/weightly/icon.png";
@@ -61,6 +65,32 @@ export const EMAIL = "hello@ardasnturk.com";
 
 export const projects: Project[] = [
   {
+    id: "confettio",
+    name: "Confettio",
+    status: "live",
+    icon: confettioIcon,
+    banner: confettioBanner,
+    featured: true,
+    version: "1.0.0",
+    updatedAt: "2026-12-07",
+    technologies: ["Swift", "SwiftUI", "SwiftData", "Live Activities", "MultipeerConnectivity"],
+    appStoreUrl: "https://apps.apple.com/app/id6841163187",
+    websiteUrl: "https://confettio.ardasnturk.com",
+  },
+  {
+    id: "stridea",
+    name: "Stridea",
+    status: "live",
+    icon: strideaIcon,
+    banner: strideaBanner,
+    featured: true,
+    version: "1.0",
+    updatedAt: "2026-12-06",
+    technologies: ["Swift", "SwiftUI", "MapKit", "HealthKit", "CloudKit", "watchOS"],
+    appStoreUrl: "https://apps.apple.com/app/id6833985701",
+    websiteUrl: "https://stridea.ardasnturk.com",
+  },
+  {
     id: "pawdemy",
     name: "Pawdemy",
     status: "live",
@@ -79,7 +109,6 @@ export const projects: Project[] = [
     status: "live",
     icon: atlevaIcon,
     banner: atlevaBanner,
-    featured: true,
     version: "1.0.0",
     updatedAt: "2026-11-04",
     technologies: ["Swift", "SwiftUI", "HealthKit", "CloudKit", "WidgetKit"],
