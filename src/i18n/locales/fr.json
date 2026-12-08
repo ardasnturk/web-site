@@ -80,6 +80,9 @@
       "sowly": {
         "description": "Un planificateur de semis pour légumes, fruits et herbes : votre climat et la météo de la semaine indiquent ce que vous pouvez semer ou planter aujourd'hui, avec une date de récolte estimée, un plan du jardin et des rappels d'arrosage. En cours de validation sur l'App Store."
       },
+      "nubbo": {
+        "description": "Une app calme et sans pub pour les 2-10 ans sur iPhone et iPad : jeux de réflexion, histoires lues à voix haute, un créateur d'histoires IA sur l'appareil, les réponses « Pourquoi, Nubbo ? » et des sons pour dormir, avec un mode enfant verrouillé. En développement."
+      },
       "kickoff": {
         "description": "Scores en direct, compositions, statistiques et alertes football pour des milliers de compétitions, gratuitement. Kickoff Pro ajoute des pronostics par IA pour chaque match."
       },

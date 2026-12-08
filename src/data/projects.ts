@@ -16,6 +16,8 @@ import howWellIcon from "../assets/projects/howwell/icon.png";
 import howWellBanner from "../assets/projects/howwell/banner.jpg";
 import sowlyIcon from "../assets/projects/sowly/icon.png";
 import sowlyBanner from "../assets/projects/sowly/banner.jpg";
+import nubboIcon from "../assets/projects/nubbo/icon.png";
+import nubboBanner from "../assets/projects/nubbo/banner.jpg";
 import kickoffIcon from "../assets/projects/kickoff/icon.png";
 import kickoffBanner from "../assets/projects/kickoff/banner.jpg";
 import vitrinIcon from "../assets/projects/vitrin/icon.png";
@@ -168,6 +170,15 @@ export const projects: Project[] = [
     banner: sowlyBanner,
     technologies: ["Swift", "SwiftUI", "WeatherKit", "MapKit", "watchOS", "On-device AI"],
     websiteUrl: "https://sowly.ardasnturk.com",
+  },
+  {
+    id: "nubbo",
+    name: "Nubbo",
+    status: "comingSoon",
+    icon: nubboIcon,
+    banner: nubboBanner,
+    technologies: ["Swift", "SwiftUI", "iPadOS", "Foundation Models", "RevenueCat"],
+    websiteUrl: "https://nubbo.ardasnturk.com",
   },
   {
     id: "kickoff",
