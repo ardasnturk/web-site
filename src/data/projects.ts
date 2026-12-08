@@ -14,6 +14,8 @@ import atlevaIcon from "../assets/projects/atleva/icon.png";
 import atlevaBanner from "../assets/projects/atleva/banner.jpg";
 import howWellIcon from "../assets/projects/howwell/icon.png";
 import howWellBanner from "../assets/projects/howwell/banner.jpg";
+import sowlyIcon from "../assets/projects/sowly/icon.png";
+import sowlyBanner from "../assets/projects/sowly/banner.jpg";
 import kickoffIcon from "../assets/projects/kickoff/icon.png";
 import kickoffBanner from "../assets/projects/kickoff/banner.jpg";
 import vitrinIcon from "../assets/projects/vitrin/icon.png";
@@ -157,6 +159,15 @@ export const projects: Project[] = [
     banner: howWellBanner,
     technologies: ["React Native", "TypeScript", "Expo", "Firebase"],
     appStoreUrl: "https://apps.apple.com/app/id6747012384",
+  },
+  {
+    id: "sowly",
+    name: "Sowly",
+    status: "comingSoon",
+    icon: sowlyIcon,
+    banner: sowlyBanner,
+    technologies: ["Swift", "SwiftUI", "WeatherKit", "MapKit", "watchOS", "On-device AI"],
+    websiteUrl: "https://sowly.ardasnturk.com",
   },
   {
     id: "kickoff",

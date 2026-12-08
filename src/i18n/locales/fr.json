@@ -77,6 +77,9 @@
       "howWell": {
         "description": "Un jeu de questions-réponses amusant entre amis. Testez à quel point vous vous connaissez."
       },
+      "sowly": {
+        "description": "Un planificateur de semis pour légumes, fruits et herbes : votre climat et la météo de la semaine indiquent ce que vous pouvez semer ou planter aujourd'hui, avec une date de récolte estimée, un plan du jardin et des rappels d'arrosage. En cours de validation sur l'App Store."
+      },
       "kickoff": {
         "description": "Scores en direct, compositions, statistiques et alertes football pour des milliers de compétitions, gratuitement. Kickoff Pro ajoute des pronostics par IA pour chaque match."
       },

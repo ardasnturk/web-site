@@ -77,6 +77,9 @@
       "howWell": {
         "description": "Ein lustiges Frage-und-Antwort-Spiel für Freunde. Finde heraus, wie gut ihr euch kennt."
       },
+      "sowly": {
+        "description": "Ein Pflanzplaner für Gemüse, Obst und Kräuter: Dein Klima und die Wettervorhersage der Woche bestimmen, was du heute säen oder pflanzen kannst, mit voraussichtlichem Erntedatum, Gartenplan und Gieß-Erinnerungen. In der App-Store-Prüfung."
+      },
       "kickoff": {
         "description": "Fußball-Liveticker, Aufstellungen, Statistiken und Benachrichtigungen aus tausenden Wettbewerben, kostenlos. Kickoff Pro bringt KI-Prognosen für jedes Spiel."
       },

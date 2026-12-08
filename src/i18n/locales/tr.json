@@ -77,6 +77,9 @@
       "howWell": {
         "description": "Arkadaşlar arası eğlenceli soru-cevap oyunu. Birbirinizi ne kadar iyi tanıdığınızı test edin."
       },
+      "sowly": {
+        "description": "Sebze, meyve ve şifalı otlar için ekim planlayıcısı: iklimin ve bu haftanın hava tahmini bugün neyi ekip dikebileceğini belirler; tahmini hasat tarihi, bahçe planı ve sulama hatırlatıcılarıyla. App Store incelemesinde."
+      },
       "kickoff": {
         "description": "Binlerce turnuvadan canlı futbol skorları, kadrolar, istatistikler ve bildirimler, ücretsiz. Kickoff Pro her maç için yapay zeka tahmini ekler."
       },
