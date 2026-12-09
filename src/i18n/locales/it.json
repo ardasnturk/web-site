@@ -46,6 +46,10 @@
     },
     "allRepos": "Vedi tutti i repository pubblici su GitHub",
     "items": {
+      "crewquest": {
+        "description": "Amici, coinquilini, famiglia e squadre si assegnano piccole missioni reali su una mappa. Completatele, dite grazie e guadagnate punti insieme, senza mai condividere la vostra posizione.",
+        "update": "Ora sull'App Store, in 11 lingue."
+      },
       "confettio": {
         "description": "12 giochi di società su un solo telefono: Tombola con una voce narrante naturale, Chi è la spia?, Indovina sulla fronte, Obbligo o verità e altro, con Capodanno e la modalità Mezzanotte integrati. Niente pubblicità, abbonamenti o account.",
         "update": "Ora sull'App Store, in 7 lingue."

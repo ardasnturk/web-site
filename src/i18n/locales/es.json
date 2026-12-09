@@ -46,6 +46,10 @@
     },
     "allRepos": "Ver todos los repositorios públicos en GitHub",
     "items": {
+      "crewquest": {
+        "description": "Amigos, compañeros de piso, familia y equipos se proponen pequeñas misiones reales en un mapa. Complétalas, da las gracias y ganad puntos juntos, sin compartir nunca tu ubicación.",
+        "update": "Ya en el App Store, en 11 idiomas."
+      },
       "confettio": {
         "description": "12 juegos de fiesta en un solo móvil: Tómbola con voz de locutor natural, ¿Quién es el espía?, Adivina en la frente, Verdad o reto y más, con Nochevieja y el modo Medianoche incluidos. Sin anuncios, sin suscripción, sin cuenta.",
         "update": "Ya en el App Store, en 7 idiomas."

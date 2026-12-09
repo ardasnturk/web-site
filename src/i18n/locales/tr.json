@@ -46,6 +46,10 @@
     },
     "allRepos": "GitHub'daki tüm açık repolara bak",
     "items": {
+      "crewquest": {
+        "description": "Arkadaşlar, ev arkadaşları, aile ve ekipler haritada birbirine küçük gerçek dünya görevleri verir. Görevleri tamamlayın, teşekkür edin ve birlikte puan toplayın; konumunuz hiç paylaşılmaz.",
+        "update": "Artık App Store'da, 11 dilde."
+      },
       "confettio": {
         "description": "Tek telefonda 12 parti oyunu: doğal sesli çekilişiyle Tombala, Casus Kim?, Alnındaki Kelime, Doğruluk mu Cesaret mi ve dahası; Yılbaşı gecesi ve Gece Yarısı Modu hazır. Reklam, abonelik ve hesap yok.",
         "update": "Artık App Store'da, 7 dilde."

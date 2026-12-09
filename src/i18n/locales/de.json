@@ -46,6 +46,10 @@
     },
     "allRepos": "Alle öffentlichen Repositories auf GitHub ansehen",
     "items": {
+      "crewquest": {
+        "description": "Freunde, Mitbewohner, Familie und Teams geben sich gegenseitig kleine Aufgaben auf einer Karte. Erledigt sie, bedankt euch und sammelt gemeinsam Punkte, ohne jemals euren Standort zu teilen.",
+        "update": "Jetzt im App Store, in 11 Sprachen."
+      },
       "confettio": {
         "description": "12 Partyspiele für ein Handy: Tombola mit natürlicher Ansagestimme, Wer ist der Spion?, Stirnraten, Wahrheit oder Pflicht und mehr, mit eingebautem Silvester und Mitternachtsmodus. Keine Werbung, kein Abo, kein Konto.",
         "update": "Jetzt im App Store, in 7 Sprachen."

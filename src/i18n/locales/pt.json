@@ -46,6 +46,10 @@
     },
     "allRepos": "Ver todos os repositórios públicos no GitHub",
     "items": {
+      "crewquest": {
+        "description": "Amigos, colegas de casa, família e equipes dão uns aos outros pequenas missões reais em um mapa. Complete-as, agradeça e ganhem pontos juntos, sem nunca compartilhar sua localização.",
+        "update": "Já na App Store, em 11 idiomas."
+      },
       "confettio": {
         "description": "12 jogos de festa em um só celular: Bingo com voz de locutor natural, Quem é o espião?, Adivinhe na testa, Verdade ou desafio e mais, com Réveillon e Modo Meia-noite incluídos. Sem anúncios, sem assinatura, sem conta.",
         "update": "Já na App Store, em 7 idiomas."

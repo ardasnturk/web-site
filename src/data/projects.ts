@@ -1,3 +1,5 @@
+import crewquestIcon from "../assets/projects/crewquest/icon.png";
+import crewquestBanner from "../assets/projects/crewquest/banner.jpg";
 import confettioIcon from "../assets/projects/confettio/icon.png";
 import confettioBanner from "../assets/projects/confettio/banner.jpg";
 import strideaIcon from "../assets/projects/stridea/icon.png";
@@ -67,6 +69,19 @@ export const EMAIL = "hello@ardasnturk.com";
 
 export const projects: Project[] = [
   {
+    id: "crewquest",
+    name: "Crewquest",
+    status: "live",
+    icon: crewquestIcon,
+    banner: crewquestBanner,
+    featured: true,
+    version: "1.0",
+    updatedAt: "2026-12-09",
+    technologies: ["Swift", "SwiftUI", "Supabase", "MapLibre", "WidgetKit"],
+    appStoreUrl: "https://apps.apple.com/app/id6844613955",
+    websiteUrl: "https://crewquest.ardasnturk.com",
+  },
+  {
     id: "confettio",
     name: "Confettio",
     status: "live",
@@ -98,7 +113,6 @@ export const projects: Project[] = [
     status: "live",
     icon: pawdemyIcon,
     banner: pawdemyBanner,
-    featured: true,
     version: "1.2.0",
     updatedAt: "2026-11-28",
     technologies: ["Swift", "SwiftUI", "CloudKit", "Foundation Models", "WidgetKit"],

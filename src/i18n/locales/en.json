@@ -46,6 +46,10 @@
     },
     "allRepos": "See all public repositories on GitHub",
     "items": {
+      "crewquest": {
+        "description": "Friends, roommates, family and teams give each other small real-world quests on a map. Complete them, say thanks and earn points together, without ever sharing your location.",
+        "update": "Now on the App Store, in 11 languages."
+      },
       "confettio": {
         "description": "12 party games for one phone: Tombola with a natural caller voice, Who's the Spy?, Forehead, Truth or Dare and more, with New Year's Eve and Midnight Mode built in. No ads, no subscription, no account.",
         "update": "Now on the App Store, in 7 languages."

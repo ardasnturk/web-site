@@ -15,21 +15,21 @@ import { countByStatus, findProject } from "../data/projects";
 import { ease } from "../data/motion";
 
 // The launch announced above the name
-const latestLaunch = findProject("confettio");
+const latestLaunch = findProject("crewquest");
 
 const firstName = "Arda";
 const lastName = "Sentürk";
 
 // Real app icons scattered around the name; deeper ones react more to the pointer
 const floatingIcons = [
-  { id: "confettio", left: "7%", top: "20%", size: 92, depth: 34, tilt: -8, wide: false },
+  { id: "crewquest", left: "7%", top: "20%", size: 92, depth: 34, tilt: -8, wide: false },
   { id: "stridea", left: "85%", top: "16%", size: 80, depth: 26, tilt: 7, wide: false },
   { id: "vitrin", left: "86%", top: "66%", size: 92, depth: 40, tilt: -6, wide: false },
   { id: "pawdemy", left: "4%", top: "62%", size: 72, depth: 22, tilt: 9, wide: false },
   { id: "finly", left: "21%", top: "10%", size: 60, depth: 16, tilt: 5, wide: true },
   { id: "atleva", left: "68%", top: "9%", size: 62, depth: 18, tilt: -5, wide: true },
   { id: "remoteCode", left: "90%", top: "42%", size: 66, depth: 20, tilt: 6, wide: true },
-  { id: "lunavia", left: "16%", top: "76%", size: 58, depth: 14, tilt: -7, wide: true },
+  { id: "confettio", left: "16%", top: "76%", size: 58, depth: 14, tilt: -7, wide: true },
   { id: "weightly", left: "72%", top: "72%", size: 56, depth: 12, tilt: 8, wide: true },
 ];
 

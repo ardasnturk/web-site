@@ -46,6 +46,10 @@
     },
     "allRepos": "Voir tous les dépôts publics sur GitHub",
     "items": {
+      "crewquest": {
+        "description": "Amis, colocataires, famille et équipes se confient de petites quêtes réelles sur une carte. Accomplissez-les, dites merci et gagnez des points ensemble, sans jamais partager votre position.",
+        "update": "Disponible sur l'App Store, en 11 langues."
+      },
       "confettio": {
         "description": "12 jeux de soirée sur un seul téléphone : Tombola avec une voix d'annonceur naturelle, Qui est l'espion ?, Devine sur le front, Action ou vérité et plus, avec le réveillon du Nouvel An et le mode Minuit intégrés. Sans pub, sans abonnement, sans compte.",
         "update": "Disponible sur l'App Store, en 7 langues."
