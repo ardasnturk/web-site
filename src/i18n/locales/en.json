@@ -94,6 +94,10 @@
         "description": "Reads your app's code and makes the store metadata, screenshots and App Previews, then runs your whole App Store Connect from one Mac app. Driven by Claude Code.",
         "update": "Metadata now follows how App Store search really works, with new keyword checks."
       },
+      "remoteDisplay": {
+        "description": "Your Mac's windows on your iPhone and iPad, one window at a time and resized to fit the screen you're holding. Use them by touch, trackpad and keyboard. No account, no server, end-to-end encrypted.",
+        "update": "First release, with a Mac app and an iPhone and iPad app on TestFlight."
+      },
       "remoteCode": {
         "description": "Drive Claude Code, Codex and Gemini CLI on your Mac from your iPhone or iPad. End-to-end encrypted, no server, no account.",
         "update": "App Review notifications: hear on your Mac and phone when an app is in review, approved or rejected."

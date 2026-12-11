@@ -94,6 +94,10 @@
         "description": "Uygulamanızın kodunu okur; mağaza metinlerini, ekran görüntülerini ve App Preview videolarını üretir, sonra tüm App Store Connect'inizi tek bir Mac uygulamasından yönetir. Claude Code ile çalışır.",
         "update": "Metinler artık App Store aramasının gerçek işleyişine göre yazılıyor; yeni anahtar kelime kontrolleri eklendi."
       },
+      "remoteDisplay": {
+        "description": "Mac'inizin pencereleri iPhone ve iPad'inizde, her seferinde tek pencere ve elinizdeki ekrana göre yeniden boyutlanmış. Dokunma, trackpad ve klavyeyle kullanın. Hesap yok, sunucu yok, uçtan uca şifreli.",
+        "update": "İlk sürüm: Mac uygulaması ve TestFlight'ta iPhone ile iPad uygulaması."
+      },
       "remoteCode": {
         "description": "Mac'inizdeki Claude Code, Codex ve Gemini CLI'ı iPhone veya iPad'den yönetin. Uçtan uca şifreli, sunucu yok, hesap yok.",
         "update": "App Review bildirimleri: bir uygulama incelemeye girdiğinde, onaylandığında veya reddedildiğinde Mac'inizde ve telefonunuzda haberiniz olur."

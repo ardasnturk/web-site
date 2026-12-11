@@ -94,6 +94,10 @@
         "description": "Lee el código de tu app y crea los metadatos de la tienda, las capturas y las App Previews, y luego gestiona todo tu App Store Connect desde una sola app para Mac. Impulsado por Claude Code.",
         "update": "Los metadatos ahora siguen cómo funciona de verdad la búsqueda de la App Store, con nuevas comprobaciones de palabras clave."
       },
+      "remoteDisplay": {
+        "description": "Las ventanas de tu Mac en tu iPhone y iPad, una a una y redimensionadas para la pantalla que tienes en la mano. Úsalas con el tacto, el trackpad y el teclado. Sin cuenta, sin servidor, con cifrado de extremo a extremo.",
+        "update": "Primera versión, con la app para Mac y la app para iPhone y iPad en TestFlight."
+      },
       "remoteCode": {
         "description": "Controla Claude Code, Codex y Gemini CLI en tu Mac desde tu iPhone o iPad. Cifrado de extremo a extremo, sin servidor, sin cuenta.",
         "update": "Notificaciones de App Review: entérate en tu Mac y en el móvil cuando una app esté en revisión, aprobada o rechazada."

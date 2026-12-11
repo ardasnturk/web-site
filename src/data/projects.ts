@@ -24,6 +24,8 @@ import kickoffIcon from "../assets/projects/kickoff/icon.png";
 import kickoffBanner from "../assets/projects/kickoff/banner.jpg";
 import vitrinIcon from "../assets/projects/vitrin/icon.png";
 import vitrinBanner from "../assets/projects/vitrin/banner.jpg";
+import remoteDisplayIcon from "../assets/projects/remote-display/icon.png";
+import remoteDisplayBanner from "../assets/projects/remote-display/banner.jpg";
 import remoteCodeIcon from "../assets/projects/remote-code/icon.png";
 import remoteCodeBanner from "../assets/projects/remote-code/banner.jpg";
 import promoStudioIcon from "../assets/projects/promo-studio/icon.png";
@@ -215,6 +217,20 @@ export const projects: Project[] = [
     technologies: ["TypeScript", "Claude Code", "Playwright", "Remotion", "macOS"],
     githubUrl: "https://github.com/ardasnturk/vitrin",
     websiteUrl: "https://vitrin.ardasnturk.com",
+  },
+  {
+    id: "remoteDisplay",
+    name: "Remote Display",
+    status: "openSource",
+    icon: remoteDisplayIcon,
+    banner: remoteDisplayBanner,
+    version: "0.1.6",
+    updatedAt: "2026-12-11",
+    technologies: ["Swift", "SwiftUI", "ScreenCaptureKit", "VideoToolbox", "E2E encryption"],
+    githubUrl: "https://github.com/ardasnturk/remote-display",
+    websiteUrl: "https://remote-display.ardasnturk.com",
+    testFlightUrl: "https://testflight.apple.com/join/F4h9AK37",
+    downloadUrl: "https://github.com/ardasnturk/remote-display/releases/latest",
   },
   {
     id: "remoteCode",
